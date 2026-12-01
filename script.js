@@ -6,4 +6,6 @@ function daysOfAYear(num){
 	else{
 		return 365;
 	}
+	const year = Number(prompt("Enter a year:"));
+console.log(daysOfAYear(year));
 }
